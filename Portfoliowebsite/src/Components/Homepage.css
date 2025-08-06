@@ -1,0 +1,64 @@
+.heroimage {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 1440px;
+    height: 649px;
+    opacity: 100%;
+    fill: #ffffff;
+    stroke: #0000;
+    background-image: url('https://cdn.pixabay.com/photo/2024/06/14/12/15/developer-8829735_1280.jpg');
+    background-size: cover; /* or contain, depending on your needs */
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.rectangle {
+    position: absolute;
+    left: -87px; ;
+    top:-18px;
+    width: 1440px;
+    height: 80px;
+    opacity: 100%;
+    fill: #292C36;
+}
+
+.navcontainer {
+    display: flex;
+    width: 1223.02px;
+    height:36px;
+    word-spacing: 716px; 
+    opacity: 100%;
+    stroke: #0000;
+    font-weight: 1;
+    color: #ffffff;
+    position: absolute;
+    left: 87px;
+    top: 18px;
+    opacity: 100%;
+}
+
+.ul {
+    list-style-type: none;
+    display: flex;
+}
+
+ .navgroupcontainer{
+    position: absolute;
+    left:818px;
+    top:9px;
+    opacity: 100%;
+    width: 405.02px;
+    height: 27px;
+    word-spacing: 32px;
+    fill: #ffffff;
+    color: #ffffff;
+}
+
+.navgroupabout{
+position: absolute;
+top: 818px;
+left: 9px;
+}
+
